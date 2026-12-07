@@ -5,11 +5,11 @@ Attack: DoS slowloris
 Encoded Label: 6
 
 Attack Evaluation Results
-precision: 0.9213483146067416
-recall: 0.82
-f1_score: 0.8677248677248677
+precision: 0.9607843137254902
+recall: 0.49
+f1_score: 0.6490066225165563
 support: 100
-true_positives: 82
-true_negatives: 1093
-false_positives: 7
-false_negatives: 18
+true_positives: 49
+true_negatives: 1098
+false_positives: 2
+false_negatives: 51

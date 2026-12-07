@@ -5,11 +5,11 @@ Attack: Fuzzers
 Encoded Label: 4
 
 Attack Evaluation Results
-precision: 0.17647058823529413
-recall: 0.12
-f1_score: 0.14285714285714285
+precision: 0.18518518518518517
+recall: 0.1
+f1_score: 0.12987012987012986
 support: 100
-true_positives: 12
-true_negatives: 788
-false_positives: 56
-false_negatives: 88
+true_positives: 10
+true_negatives: 800
+false_positives: 44
+false_negatives: 90

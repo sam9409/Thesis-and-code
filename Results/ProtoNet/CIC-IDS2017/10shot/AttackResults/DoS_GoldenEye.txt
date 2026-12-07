@@ -5,11 +5,11 @@ Attack: DoS GoldenEye
 Encoded Label: 3
 
 Attack Evaluation Results
-precision: 0.9701492537313433
-recall: 0.65
-f1_score: 0.7784431137724551
+precision: 0.49230769230769234
+recall: 0.32
+f1_score: 0.3878787878787879
 support: 100
-true_positives: 65
-true_negatives: 1115
-false_positives: 2
-false_negatives: 35
+true_positives: 32
+true_negatives: 1084
+false_positives: 33
+false_negatives: 68

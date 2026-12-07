@@ -3,11 +3,11 @@ Dataset: CIC-IDS2017
 Shot Size: 20shot
 
 Evaluation Results
-accuracy: 0.5591666666666667
-macro_precision: 0.6166588561586481
-macro_recall: 0.4792857142857144
-macro_f1: 0.4921840674355146
-average_latency_ms: 0.2845369999219353
-median_latency_ms: 0.2776999899651855
-worst_latency_ms: 0.7402999908663332
-throughput_samples_per_second: 3501.0532333911847
+accuracy: 0.665
+macro_precision: 0.5910921427534606
+macro_recall: 0.5700000000000001
+macro_f1: 0.5425082723881582
+average_latency_ms: 0.2919865834943873
+median_latency_ms: 0.28279999969527125
+worst_latency_ms: 0.8647000067867339
+throughput_samples_per_second: 3412.0725952604907

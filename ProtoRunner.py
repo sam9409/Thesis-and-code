@@ -1,5 +1,4 @@
 import os
-
 import numpy as np
 import pandas as pd
 import torch
@@ -16,7 +15,7 @@ class ProtoNetRunner:
         shot_size=5,
         test_size=100,
         random_seed=42,
-        number_of_episodes=100,
+        number_of_episodes=1000,
         learning_rate=0.001
     ):
 

@@ -5,11 +5,11 @@ Attack: Web Attack � Sql Injection
 Encoded Label: 13
 
 Attack Evaluation Results
-precision: 0.38461538461538464
-recall: 0.45454545454545453
-f1_score: 0.4166666666666667
+precision: 0.07766990291262135
+recall: 0.7272727272727273
+f1_score: 0.14035087719298245
 support: 11
-true_positives: 5
-true_negatives: 1219
-false_positives: 8
-false_negatives: 6
+true_positives: 8
+true_negatives: 1132
+false_positives: 95
+false_negatives: 3

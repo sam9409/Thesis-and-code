@@ -5,11 +5,11 @@ Attack: PortScan
 Encoded Label: 10
 
 Attack Evaluation Results
-precision: 0.2587601078167116
-recall: 0.96
-f1_score: 0.40764331210191085
+precision: 0.7938144329896907
+recall: 0.77
+f1_score: 0.7817258883248731
 support: 100
-true_positives: 96
-true_negatives: 825
-false_positives: 275
-false_negatives: 4
+true_positives: 77
+true_negatives: 1080
+false_positives: 20
+false_negatives: 23

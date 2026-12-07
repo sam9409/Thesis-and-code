@@ -5,11 +5,11 @@ Attack: Bot
 Encoded Label: 1
 
 Attack Evaluation Results
-precision: 0.4782608695652174
-recall: 0.55
-f1_score: 0.5116279069767442
+precision: 0.6428571428571429
+recall: 0.54
+f1_score: 0.5869565217391305
 support: 100
-true_positives: 55
-true_negatives: 1078
-false_positives: 60
-false_negatives: 45
+true_positives: 54
+true_negatives: 1108
+false_positives: 30
+false_negatives: 46

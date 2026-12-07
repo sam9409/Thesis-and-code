@@ -120,7 +120,7 @@ def main():
                 shot_size=shot_size,
                 test_size=test_size,
                 random_seed=random_seed,
-                number_of_episodes=100,
+                number_of_episodes=1000,
                 learning_rate=0.001
             )
 

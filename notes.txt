@@ -1,0 +1,73 @@
+. CIC-IDS2017
+SetFit
+- Generally improved its ability to classify individual attack types as the shot size increased.
+- FTP-Patator and SSH-Patator were consistently among its best-performing attacks.
+- DDoS F1-score increased from 16.67% to 96.62% between 5-shot and 20-shot.
+- DoS GoldenEye improved from 27.59% to 88.89%.
+- DoS Hulk improved from 46.30% to 86.03%.
+- Struggled to consistently classify web-based attacks.
+- SQL Injection performance decreased to 3.57% F1-score at 20-shot.
+- Demonstrated that increasing training samples benefited most, but not all, attack categories.
+Prototypical Network
+- Demonstrated inconsistent performance across attack categories.
+- Performed relatively well on selected denial-of-service attacks.
+- Struggled to correctly classify benign network traffic.
+- Increasing the shot size did not consistently improve individual attack detection.
+- Increasing training to 1,000 episodes did not resolve several classification weaknesses.
+- DoS Slowhttptest and DoS slowloris remained particularly difficult to classify in the later 5-shot experiment.
+- Demonstrated difficulty establishing distinguishable prototypes for certain attack categories.
+MAML
+- Achieved high recall across several attack categories but suffered from low precision.
+- Detected a large proportion of Bot samples but frequently incorrectly classified other samples as Bot.
+- Produced substantial numbers of false-positive class predictions.
+- Struggled with Heartbleed at 10-shot and 20-shot.
+- Increasing the shot size did not consistently improve classification performance.
+- High overall accuracy was not representative of its ability to correctly distinguish every attack category.
+Traditional Encoder
+- Achieved the highest overall classification accuracy of 95.92%.
+- Achieved a considerably lower macro F1-score of 62.26%.
+- Struggled to detect minority attack categories despite having access to substantially more training data.
+- Demonstrated weaknesses in detecting Infiltration, SQL Injection and XSS.
+- Its high accuracy did not necessarily indicate reliable detection across all attack categories.
+2. UNSW-NB15
+SetFit
+- Generic was consistently one of the best-performing attack categories, maintaining an F1-score above 91%.
+- Reconnaissance improved from 32.43% to 71.43% F1-score.
+- Shellcode improved from 18.18% to 58.72%.
+- Worms improved from 46.27% to 62.26%.
+- Struggled to classify Analysis, Backdoor, DoS and Fuzzers.
+- Increasing the shot size generally improved minority attack classification.
+- Demonstrated greater difficulty classifying UNSW-NB15 attacks compared to CIC-IDS2017.
+Prototypical Network
+- Was the weakest-performing model on UNSW-NB15.
+- No individual attack category exceeded 35% F1-score in the earlier comparison tables.
+- DoS F1-score decreased from 15.64% to 0% as the shot size increased.
+- Increasing the number of training samples provided minimal overall improvement.
+- Struggled to distinguish between the different attack categories.
+MAML
+- Generic and Normal were its strongest-performing categories.
+- Generic achieved a 97.69% F1-score at 5-shot.
+- Normal achieved a 68.57% F1-score at 5-shot.
+- Worms achieved 81.82% recall but only 1.52% precision.
+- Shellcode achieved 76.72% recall but only 3.51% precision.
+- Frequently overpredicted minority attack categories.
+- Increasing the shot size did not resolve the imbalance between precision and recall.
+Traditional Encoder
+- Achieved the highest overall accuracy of 75.63%.
+- Achieved a macro recall of only 39.50%.
+- Achieved a macro F1-score of 35.80%.
+- Demonstrated significantly weaker performance when individual classes were given equal importance.
+- Was outperformed by 20-shot SetFit in macro F1-score.
+3. Overall findings for individual attack classification
+- SetFit benefited the most from increasing the shot size.
+- MAML demonstrated strong attack sensitivity but poor classification precision.
+- ProtoNet struggled to distinguish between individual attack categories, particularly on UNSW-NB15.
+- The traditional encoder achieved high accuracy but struggled with minority attack categories.
+- Certain minority attacks were classified more effectively by few-shot models than by the traditional encoder.
+- Increasing the shot size did not guarantee improved individual attack detection.
+- FTP-Patator and SSH-Patator were particularly well classified by SetFit on CIC-IDS2017.
+- Generic was particularly well classified by SetFit and MAML on UNSW-NB15.
+- Web-based attacks remained challenging on CIC-IDS2017.
+- There was no single model that consistently performed best across every attack category.
+- Overall accuracy alone was insufficient for determining the effectiveness of a network intrusion detection system.
+- Per-class precision, recall and F1-score provided a better understanding of the strengths and weaknesses of each model.

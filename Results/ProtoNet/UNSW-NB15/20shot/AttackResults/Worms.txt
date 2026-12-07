@@ -5,11 +5,11 @@ Attack: Worms
 Encoded Label: 9
 
 Attack Evaluation Results
-precision: 0.14285714285714285
-recall: 0.11363636363636363
-f1_score: 0.12658227848101267
+precision: 0.0967741935483871
+recall: 0.13636363636363635
+f1_score: 0.11320754716981132
 support: 44
-true_positives: 5
-true_negatives: 870
-false_positives: 30
-false_negatives: 39
+true_positives: 6
+true_negatives: 844
+false_positives: 56
+false_negatives: 38

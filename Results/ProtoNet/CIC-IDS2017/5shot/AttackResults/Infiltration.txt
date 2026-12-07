@@ -5,11 +5,11 @@ Attack: Infiltration
 Encoded Label: 9
 
 Attack Evaluation Results
-precision: 0.28888888888888886
-recall: 0.5
-f1_score: 0.36619718309859156
+precision: 0.0
+recall: 0.0
+f1_score: 0.0
 support: 26
-true_positives: 13
-true_negatives: 1180
-false_positives: 32
-false_negatives: 13
+true_positives: 0
+true_negatives: 1188
+false_positives: 24
+false_negatives: 26
